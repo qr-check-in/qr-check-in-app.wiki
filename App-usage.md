@@ -5,7 +5,7 @@ Upon opening the app, the user will be greeted at a screen to scan a QR code for
 1. [Checking into an event](#scanning-a-QR-code-to-check-into-an-event)
 2. [Viewing your events](#viewing-events)
 3. [Creating and managing events](#managing-events)
-4. [Viewing and editing profile](#viewing-and-modifying-your-profile)
+4. [Viewing and editing profile](#viewing-and-editing-your-profile)
 
 As an admin, the page for viewing events looks different due to their extra privileges. They are able to view and delete all events, users, and images.
  * [Admin dashboard](#admin-dashboard)
@@ -19,7 +19,7 @@ As an admin, the page for viewing events looks different due to their extra priv
 ## Managing events
 
 
-## Viewing and modifying your profile
+## Viewing and editing your profile
 
 ## Editing profile
 
