@@ -3,4 +3,4 @@
 
 **Project overview and planning**
 * [Object Oriented Analysis of Project](https://github.com/CMPUT301W24T11/AndroidAlchemists/wiki/Object-Oriented-Analysis-of-Project)
-* [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T11/AndroidAlchemists/wiki/UI-Mockups-and-Storyboard-Sequences)
+* [App usage](https://github.com/CMPUT301W24T11/AndroidAlchemists/wiki/UI-Mockups-and-Storyboard-Sequences)
