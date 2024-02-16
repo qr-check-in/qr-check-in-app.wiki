@@ -33,10 +33,16 @@ The cards can be split into 3 general categories:
   </tr>
 </table>
 
-
-| Class Name      | Responsibilities                    | Collaborators               |
-|-----------------|-------------------------------------|-----------------------------|
-| Organizer    | Create an __event__<br>Generate the event's __QR code__ and __promo QR code__<br>Send push __notifications__ to attendees of that event<br>Upload an __event poster__ | Event<br>QR code<br>Promotional QR code<br>Notification<br> Event poster |
+<!-- Organizer -->
+<table>
+  <tr>
+    <th colspan="2" style="text-align:center">Organizer</th>
+  </tr>
+  <tr>
+    <td>Create an <strong>event</strong><br>Generate the event's <strong>QR code</strong> and <strong>promo QR code</strong><br>Send push <strong>notifications</strong> to attendees of that event<br>Upload an <strong>event poster</strong></td>
+    <td>Event<br>QR code<br>Promotional QR code<br>Notification<br>Event poster</td>
+  </tr>
+</table>
 
 | Class Name      | Responsibilities                    | Collaborators               |
 |-----------------|-------------------------------------|-----------------------------|
