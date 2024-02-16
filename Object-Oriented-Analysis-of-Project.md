@@ -126,18 +126,46 @@ The cards can be split into 3 general categories:
 
 # Miscellaneous
 ---
-| Class Name      | Responsibilities                    | Collaborators               |
-|-----------------|-------------------------------------|-----------------------------|
-| Location        | Can be linked to an __attendee__ or __event__| Attendee<br>Event |
+<!-- Location -->
+<table>
+  <tr>
+    <th colspan="2" style="text-align:center">Location</th>
+  </tr>
+  <tr>
+    <td>Can be linked to an <strong>attendee</strong> or <strong>event</strong></td>
+    <td>Attendee<br>Event</td>
+  </tr>
+</table>
 
-| Class Name      | Responsibilities                    | Collaborators               |
-|-----------------|-------------------------------------|-----------------------------|
-| Profile         | Linked to an __attendee's__ app installation<br>Can (optionally) store the following attendee info:<br>   1. __Location__<br>   2. __Profile picture__<br>   3. First and/or last name<br>   4. Homepage<br>   5. Contact information | Attendee<br>Location<br>Profile picture |
+<!-- Profile -->
+<table>
+  <tr>
+    <th colspan="2" style="text-align:center">Profile</th>
+  </tr>
+  <tr>
+    <td>Linked to an <strong>attendee's</strong> app installation<br>Can (optionally) store the following attendee info:<br>   1. Location<br>   2. Profile picture<br>   3. First and/or last name<br>   4. Homepage<br>   5. Contact information</td>
+    <td>Attendee<br>Location<br>Profile picture</td>
+  </tr>
+</table>
 
-| Class Name      | Responsibilities                    | Collaborators               |
-|-----------------|-------------------------------------|-----------------------------|
-| Profile picture    | Linked to an attendee's __profile__<br>Can be uploaded/removed by it's __attendee__<br>Is automatically generated if attendee doesn't upload it<br>Is a type of __image__ | Profile<br>Attendee<br>Image |
+<!-- Profile picture -->
+<table>
+  <tr>
+    <th colspan="2" style="text-align:center">Profile picture</th>
+  </tr>
+  <tr>
+    <td>Linked to an attendee's <strong>profile</strong><br>Can be uploaded/removed by its <strong>attendee</strong><br>Is automatically generated if attendee doesn't upload it<br>Is a type of <strong>image</strong></td>
+    <td>Profile<br>Attendee<br>Image</td>
+  </tr>
+</table>
 
-| Class Name      | Responsibilities                    | Collaborators               |
-|-----------------|-------------------------------------|-----------------------------|
-| Image           | Can be deleted by it's uploaded or an __admin__<br>Knows which __organizer/attendee__ created it | Admin<br>Organizer<br>Attendee |
+<!-- Image -->
+<table>
+  <tr>
+    <th colspan="2" style="text-align:center">Image</th>
+  </tr>
+  <tr>
+    <td>Can be deleted by its uploader or an <strong>admin</strong><br>Knows which <strong>organizer/attendee</strong> created it</td>
+    <td>Admin<br>Organizer<br>Attendee</td>
+  </tr>
+</table>
