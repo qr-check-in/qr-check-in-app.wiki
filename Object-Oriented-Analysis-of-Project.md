@@ -1,3 +1,4 @@
+# Overview
 This page contains CRC cards representing classes the app uses to function.
 
 The cards can be split into 3 general categories:
@@ -8,7 +9,7 @@ The cards can be split into 3 general categories:
 3. [Miscellaneous](#Miscellaneous) classes 
    * Work with data uploaded by the app's users
 
-# Actors
+## Actors
 ---
 <!-- Attendee -->
 <table>
@@ -55,7 +56,7 @@ The cards can be split into 3 general categories:
   </tr>
 </table>
 
-# Events
+## Events
 ---
 
 <!-- Event -->
@@ -124,7 +125,7 @@ The cards can be split into 3 general categories:
   </tr>
 </table>
 
-# Miscellaneous
+## Miscellaneous
 ---
 <!-- Location -->
 <table>
