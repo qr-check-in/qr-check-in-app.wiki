@@ -43,4 +43,5 @@ This page contains CRC cards modelling our key classes according to this format:
 
 | Class Name      | Responsibilities                    | Collaborators               |
 |-----------------|-------------------------------------|-----------------------------|
-| Profile         | Linked to an __attendee's__ app installation<br>Can (optionally) store the following attendee info:<br>   1. __location__<br>   2. name<br>   3. __profile picture__<br>   4. homepage<br>   5. contact info | CollaboratorClass1<br>CollaboratorClass2 |
+| Profile         | Linked to an __attendee's__ app installation<br>Can (optionally) store the following attendee info:<br>   1. __Location__<br>   2. __Profile picture__<br>   3. First and/or last name<br>   4. Homepage<br>   5. Contact information | Attendee<br>Location<br>Profile picture |
+
