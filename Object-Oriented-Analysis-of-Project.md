@@ -1,11 +1,18 @@
-This page contains CRC cards modelling our key classes according to this format:
+This page contains CRC cards modelling our key classes
 
-| Class Name      | Responsibilities                    | Collaborators               |
-|-----------------|-------------------------------------|-----------------------------|
-| ExampleClass    | Responsibility 1<br>Responsibility 2<br>Responsibility 3 | CollaboratorClass1<br>CollaboratorClass2 |
+>| Class Name      | Responsibilities                    | Collaborators               |
+>|-----------------|-------------------------------------|-----------------------------|
+>| ExampleClass    | Responsibility 1<br>Responsibility 2<br>Responsibility 3 | CollaboratorClass1<br>CollaboratorClass2 |
 
----
-#Actors
+The cards can be split into 3 general categories
+1. [Actor classes](#actors)
+   * Represent different users of the app
+2. Event classes 
+   * Responsible for the main functionalities of the app
+3. Miscellaneous classes 
+   * Work with data uploaded by users of the app
+
+# Actors
 ---
 | Class Name      | Responsibilities                    | Collaborators               |
 |-----------------|-------------------------------------|-----------------------------|
@@ -19,8 +26,7 @@ This page contains CRC cards modelling our key classes according to this format:
 |-----------------|-------------------------------------|-----------------------------|
 | Admin           | Can view and delete every __event__, __profile__, and __image__ | Event<br>Profile<br>Image |
 
----
-#Events
+# Events
 ---
 | Class Name      | Responsibilities                    | Collaborators               |
 |-----------------|-------------------------------------|-----------------------------|
@@ -46,8 +52,8 @@ This page contains CRC cards modelling our key classes according to this format:
 |-----------------|-------------------------------------|-----------------------------|
 | Notification    | Holds a message<br>Can be sent to an __event's attendees__ by it's __organizer__ | Event<br>Attendee<br>Organizer |
 
-#Miscellaneous
-
+# Miscellaneous
+---
 | Class Name      | Responsibilities                    | Collaborators               |
 |-----------------|-------------------------------------|-----------------------------|
 | Location        | Can be linked to an __attendee__ or __event__| Attendee<br>Event |
