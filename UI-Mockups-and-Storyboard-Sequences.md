@@ -5,7 +5,11 @@ Upon launching the app for the first time, the user will be prompted for camera 
 1. [Regular app launch](#regular-app-launch)
 2. [Admin app launch](#admin-app-launch)
 
-The user can check into an event, 
+There are 4 buttons on the taskbar corresponding to the following main features
+1. Scan a QR code
+2. View events
+3. Create an event
+4. View your profile
 
 ## Regular app launch
 
