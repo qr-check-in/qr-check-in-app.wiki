@@ -45,3 +45,6 @@ This page contains CRC cards modelling our key classes according to this format:
 |-----------------|-------------------------------------|-----------------------------|
 | Profile         | Linked to an __attendee's__ app installation<br>Can (optionally) store the following attendee info:<br>   1. __Location__<br>   2. __Profile picture__<br>   3. First and/or last name<br>   4. Homepage<br>   5. Contact information | Attendee<br>Location<br>Profile picture |
 
+| Class Name      | Responsibilities                    | Collaborators               |
+|-----------------|-------------------------------------|-----------------------------|
+| Profile picture    | Linked to an attendee's __profile__<br>Can be uploaded/removed by it's __attendee__<br>Is automatically generated if attendee doesn't upload it<br>Is a type of __image__ | Profile<br>Attendee<br>Image |
