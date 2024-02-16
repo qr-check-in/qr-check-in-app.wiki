@@ -26,4 +26,4 @@ As an admin, the page for viewing events looks different due to their extra priv
 ![Group 35](https://github.com/CMPUT301W24T11/AndroidAlchemists/assets/73810792/e96ed29f-76e2-47b8-bdc8-7ad228478a19)
 
 # Admin dashboard
-![Group 34 (1)](https://github.com/CMPUT301W24T11/AndroidAlchemists/assets/73810792/c46aaea6-5ba1-44a4-aa02-9e3fec8bcbb8)
+![Group 38](https://github.com/CMPUT301W24T11/AndroidAlchemists/assets/73810792/dac5d5b5-556f-4de5-96b0-d33f93d3a0a0)
