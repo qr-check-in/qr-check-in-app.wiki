@@ -1,16 +1,12 @@
-This page contains CRC cards modelling our key classes
+This page contains CRC cards representing classes the app uses to function.
 
->| Class Name      | Responsibilities                    | Collaborators               |
->|-----------------|-------------------------------------|-----------------------------|
->| ExampleClass    | Responsibility 1<br>Responsibility 2<br>Responsibility 3 | CollaboratorClass1<br>CollaboratorClass2 |
-
-The cards can be split into 3 general categories
-1. [Actor classes](#actors)
+The cards can be split into 3 general categories:
+1. [Actor](#actors) classes
    * Represent different users of the app
-2. Event classes 
+2. [Event](#events) classes 
    * Responsible for the main functionalities of the app
-3. Miscellaneous classes 
-   * Work with data uploaded by users of the app
+3. [Miscellaneous](#Miscellaneous) classes 
+   * Work with data uploaded by the app's users
 
 # Actors
 ---
