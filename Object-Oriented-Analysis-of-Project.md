@@ -10,9 +10,29 @@ The cards can be split into 3 general categories:
 
 # Actors
 ---
-| Class Name      | Responsibilities                    | Collaborators               |
-|-----------------|-------------------------------------|-----------------------------|
-| Attendee        | Attends an __event__<br>Can scan an event's __QR code__ or __promo QR code__<br>Has a profile<br>Can share/remove __profile details and picture__<br>Can share their __location__ to the app| Event<br>QR code<br>Promotional QR code<br>Profile<br>Location |
+
+<table>
+  <tr>
+    <th colspan="2" style="text-align:center">Attendee</th>
+  </tr>
+  <tr>
+    <td>
+      Attends an <strong>event</strong><br>
+      Can scan an event's <strong>QR code</strong> or <strong>promo QR code</strong><br>
+      Has a profile<br>
+      Can share/remove <strong>profile details and picture</strong><br>
+      Can share their <strong>location</strong> to the app
+    </td>
+    <td>
+      Event<br>
+      QR code<br>
+      Promotional QR code<br>
+      Profile<br>
+      Location
+    </td>
+  </tr>
+</table>
+
 
 | Class Name      | Responsibilities                    | Collaborators               |
 |-----------------|-------------------------------------|-----------------------------|
