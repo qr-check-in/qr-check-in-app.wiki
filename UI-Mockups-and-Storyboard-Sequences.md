@@ -1,15 +1,14 @@
 # Overview
 This page contains a basic guide to using the app. 
 
-Upon launching the app for the first time, the user will be prompted for camera access permissions. They will be identified as either a regular user or an admin based on their config files. Click the links below to jump to the desired start screen
-1. [Regular app launch](#regular-app-launch)
-2. [Admin app launch](#admin-app-launch)
+Upon opening the app, the user will be greeted at a screen to scan a QR code for easier access when signing into an event at a busy venue. There are also 4 other buttons on the taskbar corresponding to the following main features available to regular users.
+1. [Signing into an event](#scanning-a-QR-code-to-check-into-an-event)
+2. [Viewing your events](#viewing-events)
+3. [Creating and managing events](#managing-events)
+4. [Viewing and editing profile](#viewing-and-modifying-your-profile)
 
-There are 4 buttons on the taskbar corresponding to the following main features
-1. [Sign into an event](#scanning-a-QR-code-to-check-into-an-event)
-2. [View events](#viewing-events)
-3. [Create an event](#creating-an-event)
-4. [View/edit profile](#viewing-and-modifying-your-profile)
+As an admin, the page for viewing events looks different due to their extra privileges. They are able to view and delete all events, users, and images.
+ * [Admin dashboard](#admin-dashboard)
 
 # Regular app launch
 
@@ -17,10 +16,10 @@ There are 4 buttons on the taskbar corresponding to the following main features
 
 ## Viewing events
 
-## Creating an event
+## Managing events
 
 ## Viewing and modifying your profile
 
 ## Editing profile
 
-# Admin app launch
+# Admin dashboard
