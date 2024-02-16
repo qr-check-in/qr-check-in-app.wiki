@@ -4,18 +4,27 @@ This page contains CRC cards modelling our key classes according to this format:
 |-----------------|-------------------------------------|-----------------------------|
 | ExampleClass    | Responsibility 1<br>Responsibility 2<br>Responsibility 3 | CollaboratorClass1<br>CollaboratorClass2 |
 
-
+---
+#Actors
+---
 | Class Name      | Responsibilities                    | Collaborators               |
 |-----------------|-------------------------------------|-----------------------------|
-| Event           | Tracks which __attendees__ are present via __QR code scans__<br>Created by an __organizer__<br>Has a __location__<br>Can be associated with a __poster image__<br>Can have a __promotional__ and/or check-in __QR code__|Attendee<br>QR code scan<br>Organizer<br>Location<br>Event poster<br>Promotional QR code<br>QR code |
-
-| Class Name      | Responsibilities                    | Collaborators               |
-|-----------------|-------------------------------------|-----------------------------|
-| Attendee        | Attends an __event__<br>Can scan an event's __QR code__ or __promo QR code__<br>Has a profile<br>Can share/remove __profile details and pictures__<br>Can share their __location__ to the app| Event<br>QR code<br>Promotional QR code<br>Profile<br>Location |
+| Attendee        | Attends an __event__<br>Can scan an event's __QR code__ or __promo QR code__<br>Has a profile<br>Can share/remove __profile details and picture__<br>Can share their __location__ to the app| Event<br>QR code<br>Promotional QR code<br>Profile<br>Location |
 
 | Class Name      | Responsibilities                    | Collaborators               |
 |-----------------|-------------------------------------|-----------------------------|
 | Organizer    | Create an __event__<br>Generate the event's __QR code__ and __promo QR code__<br>Send push __notifications__ to attendees of that event<br>Upload an __event poster__ | Event<br>QR code<br>Promotional QR code<br>Notification<br> Event poster |
+
+| Class Name      | Responsibilities                    | Collaborators               |
+|-----------------|-------------------------------------|-----------------------------|
+| Admin           | Can view and delete every __event__, __profile__, and __image__ | Event<br>Profile<br>Image |
+
+---
+#Events
+---
+| Class Name      | Responsibilities                    | Collaborators               |
+|-----------------|-------------------------------------|-----------------------------|
+| Event           | Tracks which __attendees__ are present via __QR code scans__<br>Created by an __organizer__<br>Has a __location__<br>Can be associated with a __poster image__<br>Can have a __promotional__ and/or check-in __QR code__|Attendee<br>QR code scan<br>Organizer<br>Location<br>Event poster<br>Promotional QR code<br>QR code |
 
 | Class Name      | Responsibilities                    | Collaborators               |
 |-----------------|-------------------------------------|-----------------------------|
@@ -37,6 +46,8 @@ This page contains CRC cards modelling our key classes according to this format:
 |-----------------|-------------------------------------|-----------------------------|
 | Notification    | Holds a message<br>Can be sent to an __event's attendees__ by it's __organizer__ | Event<br>Attendee<br>Organizer |
 
+#Miscellaneous
+
 | Class Name      | Responsibilities                    | Collaborators               |
 |-----------------|-------------------------------------|-----------------------------|
 | Location        | Can be linked to an __attendee__ or __event__| Attendee<br>Event |
@@ -52,7 +63,3 @@ This page contains CRC cards modelling our key classes according to this format:
 | Class Name      | Responsibilities                    | Collaborators               |
 |-----------------|-------------------------------------|-----------------------------|
 | Image           | Can be deleted by it's uploaded or an __admin__<br>Knows which __organizer/attendee__ created it | Admin<br>Organizer<br>Attendee |
-
-| Class Name      | Responsibilities                    | Collaborators               |
-|-----------------|-------------------------------------|-----------------------------|
-| Admin           | Can view and delete every __event__, __profile__, and __image__ | Event<br>Profile<br>Image |
