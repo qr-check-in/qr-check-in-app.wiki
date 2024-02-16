@@ -18,6 +18,7 @@ As an admin, the page for viewing events looks different due to their extra priv
 
 ## Managing events
 
+
 ## Viewing and modifying your profile
 
 ## Editing profile
