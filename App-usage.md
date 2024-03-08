@@ -14,11 +14,10 @@ As an admin, the page for viewing events looks different due to their extra priv
 # Regular app launch
 
 ## Scanning a QR code to check into an event
-![Group 33 (1)](https://github.com/CMPUT301W24T11/AndroidAlchemists/assets/73810792/f2ee51dc-6ea5-4255-8e7e-856be67ed41b)
+![Group 33 (1)](https://github.com/CMPUT301W24T11/AndroidAlchemists/assets/105318087/86dbbaf5-2fbf-4e8f-a5d9-9898a2e73a73)
 
 ## Creating and managing events
 ### Creating an event
-![Group 36 (1)](https://github.com/CMPUT301W24T11/AndroidAlchemists/assets/73810792/21905f19-9b51-4afe-85c5-f4abcaa9e447)
 ![Group 36 (1)](https://github.com/CMPUT301W24T11/AndroidAlchemists/assets/105318087/8de20487-ff94-4a95-ba19-a02162ca89d2)
 
 ### Managing an event
