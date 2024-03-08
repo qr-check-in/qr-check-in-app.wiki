@@ -1,6 +1,7 @@
 # Overview
 This page is a basic guide to using the app. It contains UI mockups and storyboard sequences meant to guide you through the apps functionalities.
-**Note: MUST BE VIEWED IN DARK MODE**
+
+> **Note: MUST BE VIEWED IN DARK MODE**
 
 Upon opening the app, the user will be greeted at a screen to scan a QR code for easier access when signing into an event at a busy venue. There are also 3 other buttons on the taskbar corresponding to the following main features available to regular users.
 1. [Viewing and checking into an event](#scanning-a-QR-code-to-check-into-an-event)
