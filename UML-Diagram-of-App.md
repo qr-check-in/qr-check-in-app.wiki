@@ -1,0 +1,1 @@
+This is the UML diagram modelling the classes that are used to make the app work
