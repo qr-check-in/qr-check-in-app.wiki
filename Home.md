@@ -1,7 +1,7 @@
 # Welcome to the AndroidAlchemists wiki!
 
 # App Demonstration
-[App Demonstration](https://youtu.be/iMXVZj0Imzk)
+[![AppDemo](https://img.youtube.com/vi/T_tpaNBHgT4/0.jpg)](https://youtu.be/T_tpaNBHgT4)
 
 # Project Members
 * [Daniel Thai](https://github.com/slappy163)
